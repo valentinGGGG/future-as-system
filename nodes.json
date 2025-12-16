@@ -1,0 +1,20 @@
+[
+  {
+    "id": "order-solar",
+    "title": "Order of the Solar Suture",
+    "x": 400,
+    "y": 200,
+    "color": "#C9A24D",
+    "lineage": "solar",
+    "description": "A post-symbolic heliotechnical order concerned with suturing consciousness to stellar processes."
+  },
+  {
+    "id": "order-lunar",
+    "title": "Lunar Refraction Sect",
+    "x": 900,
+    "y": 500,
+    "color": "#6F8CFF",
+    "lineage": "lunar",
+    "description": "An order devoted to recursive reflection, memory diffraction, and nocturnal computation."
+  }
+]

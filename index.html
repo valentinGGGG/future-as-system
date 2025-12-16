@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esoteric Node Graph</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Viewport -->
+  <div id="viewport" tabindex="0">
+    <div id="canvas"></div>
+  </div>
+
+  <!-- Inspector Panel -->
+  <div id="inspector" class="hidden">
+    <div id="inspector-header">
+      <span id="inspector-title">Node</span>
+      <button id="close-inspector">×</button>
+    </div>
+
+    <!-- Lore -->
+    <textarea
+      id="inspector-lore"
+      placeholder="..."
+    ></textarea>
+
+    <!-- Controls -->
+    <div id="inspector-controls">
+      <input
+        type="color"
+        id="inspector-color"
+        title="Node border color"
+      />
+
+      <label for="inspector-media-upload" class="upload-button">
+        Upload Media
+      </label>
+      <input
+        type="file"
+        id="inspector-media-upload"
+        accept="image/*"
+        hidden
+      />
+    </div>
+
+    <!-- Media Grid -->
+    <div id="inspector-media"></div>
+
+    <!-- Resize Handle -->
+    <div id="resize-handle"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
